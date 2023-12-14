@@ -4,9 +4,9 @@ There are some websites where My Web Shortcuts isn't able to work properly, this
 
 We will update this list consistently based on the User Reports, and try our best to make the extension work there if possible.
 
-🔴 **HOW TO REPORT SUCH EXTENSIONS?**
+🔴 **HOW TO REPORT SUCH WEBSITES?**
 
-Please go to [this discussion](https://github.com/mywebshortcuts/mywebshortcuts/discussions/60) and share the extension you found creating issues with My Web Shortcuts.
+Please go to [this discussion](https://github.com/mywebshortcuts/mywebshortcuts/discussions/60) and share the website.
 
 ## List of the websites
 - [twitter.com](https://twitter.com/) - The elements inside a dropdown/options (like a button inside more options in a tweet page) can't get selected.
